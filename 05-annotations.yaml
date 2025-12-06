@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: annotations
+  labels:
+    project: roboshop
+    environment: dev
+    component: mysql
+  annotations:
+    description: "This pod is created to demonstrate pod annotations"
+spec: 
+  containers:
+  - name: nginx
+    image: nginx
